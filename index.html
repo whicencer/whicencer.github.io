@@ -1,16 +1,145 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>&commat;whicencer</title>
+  <style>
+    body {
+      font-family: 'Lucida Console', monospace;
+      background-color: #121212;
+      color: #ffffff;
+      margin: 0;
+      padding: 20px;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    h1, h2, h3, p, ul {
+      margin: 0;
+    }
+
+    h1 {
+      font-size: 22px;
+      line-height: 1.3;
+      margin-bottom: 8px;
+    }
+
+    h2 {
+      font-size: 17px;
+      line-height: 1.3;
+      margin-bottom: 14px;
+    }
+
+    h3 {
+      font-size: 15px;
+      line-height: 1.4;
+      margin-bottom: 4px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    a {
+      color: steelblue;
+    }
+
+    .container {
+      position: relative;
+      max-width: 800px;
+      margin: 0 auto;
+      border: 1px solid gray;
+      padding: 28px;
+      box-sizing: border-box;
+
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+    }
+
+    .profile {
+      margin-top: 12px;
+    }
+
+    .profile-about {
+      margin-top: 12px;
+    }
+
+    .projects-list {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .updated-date {
+      position: absolute;
+      top: 10px;
+      right: 28px;
+
+      color: gray;
+      font-style: italic;
+      font-size: 12px;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 12px;
+      }
+
+      .container {
+        padding: 20px;
+      }
+
+      .updated-date {
+        right: 20px;
+      }
+    }
+  </style>
 </head>
-<body style="display: flex; flex-direction: column">
-    <a href="john/index.html">John's resume</a>
-    <a href="webovio/index.html">Webovio</a>
-    <a href="productly/index.html">Productly</a>
-    <a href="moregrid/index.html">Grid test layout</a>
-    <a href="wordle/index.html">Wordle</a>
+<body>
+  <div class="container">
+    <p class="updated-date">Updated on 7 Dec 2026</p>
+    <div class="profile">
+      <h1>&commat;whicencer</h1>
+      <div class="profile-links">
+        <a href="https://t.me/whicencer">Telegram</a>
+        |
+        <a href="https://github.com/whicencer">Github</a>
+        |
+        <a href="#">Blog</a>
+      </div>
+      <p class="profile-about">Hi, my name is Daniel, I build Telegram bots, Mini Apps, AI tools and agents</p>
+    </div>
+    <div class="projects">
+      <h2>Projects:</h2>
+      <div class="projects-list">
+        <div class="project">
+          <h3>
+            <a href="https://github.com/whicencer/vyrse">Vyrse</a>
+          </h3>
+          <p>
+            AI secretary for Telegram chats on smart glasses
+            <span style="color: gray;">(for <a href="https://dorahacks.io/hackathon/even-realities">Heads Up Hackathon</a>)</span>
+          </p>
+          <p style="color: gray; margin-top: 6px;">Telegram Chat Automation · <a href="https://www.youtube.com/watch?v=nK9bK1EQ92g">Demo video</a></p>
+        </div>
+        <div class="project">
+          <h3>
+            <a href="https://github.com/whicencer/token-holder-verifier">Token Holder Verifier</a>
+          </h3>
+          <p>Token-gated access to Telegram groups via TON wallet</p>
+          <p style="color: gray; margin-top: 6px;">TON Connect</p>
+        </div>
+      </div>
+    </div>
+    <div class="contact">
+      <h2>Contact me:</h2>
+      <ul>
+        <li>Telegram: <a href="https://t.me/whicencer">&commat;whicencer</a></li>
+        <li>Email: <a href="mailto:whicencer&commat;proton.me">whicencer&commat;proton.me</a></li>
+      </ul>
+    </div>
+  </div>
 </body>
 </html>
